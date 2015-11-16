@@ -19,6 +19,7 @@ Before compiling the MapReduce-Inchworm code, you have to modify one of Makefile
 You must put your include directory and library file into the first two lines of Makefile as follows,
 
 **INC_DIR = Your_INCLUDE_DIR/**
+
 **MR_LIB = Your_MapReduceLIB_DIR/libmrmpi_XXXX.a**
 
 After the modification of Makefile, enter the MapReduce-Inchworm directory and type:
