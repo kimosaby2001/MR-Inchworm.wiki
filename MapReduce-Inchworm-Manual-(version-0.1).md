@@ -1,4 +1,3 @@
-# **the MR-Inchworm documentation**
 
 ## 1. Installation
 
