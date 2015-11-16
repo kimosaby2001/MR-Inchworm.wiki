@@ -16,7 +16,7 @@ This will create a directory, _MR-Inchworm/_
 
 Before compiling the MapReduce-Inchworm code, you have to modify one of Makefiles to locate the include directory and library file for MapReduce-MPI C++ library. The location of the Makefile is located at **MR_Inchworm/Makefile.mpicc**.
 
-You must put your include directory and library file into the first two lines of Makefile as follows,
+You must put your include directory and library file into the first two lines in the makefile as follows,
 
 **INC_DIR = Your_INCLUDE_DIR/**
 
